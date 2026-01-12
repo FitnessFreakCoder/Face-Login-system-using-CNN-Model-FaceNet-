@@ -1,3 +1,8 @@
+<img width="1313" height="462" alt="Screenshot 2026-01-12 213415" src="https://github.com/user-attachments/assets/264f1be6-311d-43f8-9699-b2b7a4aa8548" />
+<img width="1872" height="981" alt="Screenshot 2026-01-12 213338" src="https://github.com/user-attachments/assets/974f0c72-a583-4e95-bdcf-da6775c5cb15" />
+<img width="1300" height="548" alt="Screenshot 2026-01-12 213306" src="https://github.com/user-attachments/assets/5fcfe60a-bce5-4733-ad92-000866d0f6d5" />
+<img width="1309" height="563" alt="Screenshot 2026-01-12 213158" src="https://github.com/user-attachments/assets/07cbc3fd-8e77-42db-ab9d-644b73f21908" />
+<img width="1907" height="1083" alt="Screenshot 2026-01-12 213108" src="https://github.com/user-attachments/assets/493d14a7-362e-413d-a18b-252fd2545db0" />
 # 🔐 Face Login System using Deep Learning & FAISS
 
 A secure biometric authentication system that allows users to log in using their **face instead of passwords**.  
