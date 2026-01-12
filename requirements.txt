@@ -1,0 +1,9 @@
+flask
+opencv-python
+numpy
+faiss-cpu
+tensorflow
+keras
+pillow
+mtcnn
+scikit-learn
